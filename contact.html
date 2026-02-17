@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Green Jay Oil & Gas</title>
+  <meta name="description" content="Contact Green Jay Oil & Gas for partnerships, inquiries, and energy solutions." />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+<link rel="manifest" href="site.webmanifest">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fadeUp {
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .delay-1 { animation-delay: 0.2s; }
+    .delay-2 { animation-delay: 0.4s; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+<header class="bg-green-900 text-white sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+ <a href="index.html" class="flex items-center gap-3">
+  <img src="logo.png"
+       alt="Green Jay Oil & Gas Logo"
+       class="h-20 w-auto" />
+  <span class="sr-only">Green Jay Oil & Gas</span>
+</a>
+
+
+    <!-- Desktop Nav -->
+    <nav class="space-x-6 hidden md:flex">
+      <a href="index.html" class="hover:text-green-300">Home</a>
+      <a href="about.html" class="hover:text-green-300">About</a>
+      <a href="services.html" class="hover:text-green-300">Services</a>
+      <a href="sustainability.html" class="hover:text-green-300">Sustainability</a>
+      <a href="contact.html" class="hover:text-green-300">Contact</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button id="menuBtn" class="md:hidden focus:outline-none">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2"
+           viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="hidden bg-green-900 md:hidden px-6 pb-6 space-y-4 animate-scaleIn">
+    <a href="index.html" class="block">Home</a>
+    <a href="about.html" class="block">About</a>
+    <a href="services.html" class="block">Services</a>
+    <a href="sustainability.html" class="block">Sustainability</a>
+    <a href="contact.html" class="block">Contact</a>
+  </div>
+</header>
+
+
+  <!-- Hero -->
+  <section class="relative text-white">
+    <div class="absolute inset-0">
+      <img src="contact.jpg" alt="Contact Green Jay Oil & Gas" class="w-full h-full object-cover" />
+    </div>
+    <div class="relative max-w-7xl mx-auto px-6 py-28 text-center">
+      <h2 class="text-4xl md:text-5xl font-extrabold animate-fadeUp">Contact Us</h2>
+      <p class="mt-6 text-lg text-green-100 animate-fadeUp delay-1">
+        Let’s discuss partnerships, projects, and energy solutions.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="py-24">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start">
+
+      <!-- Info -->
+      <div class="animate-fadeUp">
+        <h3 class="text-2xl font-semibold">Get in Touch</h3>
+        <p class="mt-4 text-gray-600">
+          We welcome inquiries from partners, clients, and stakeholders across the global energy sector.
+        </p>
+
+        <div class="mt-8 space-y-4 text-gray-700">
+          <p><strong>Email:</strong> greenjayoilandgastechnical@gmail.com</p>
+          <p><strong>Business Hours:</strong> Mon – Fri, 9:00 AM – 6:00 PM</p>
+          <p><strong>Global Operations</strong></p>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form
+        action="https://formspree.io/f/xvzbpeyo"
+        method="POST"
+        class="bg-gray-50 p-10 rounded-3xl shadow animate-fadeUp delay-2 space-y-6"
+      >
+        <input
+          type="text"
+          name="name"
+          placeholder="Full Name"
+          class="w-full p-4 rounded-xl border"
+          required
+        />
+
+        <input
+          type="email"
+          name="email"
+          placeholder="Email Address"
+          class="w-full p-4 rounded-xl border"
+          required
+        />
+
+        <input
+          type="text"
+          name="company"
+          placeholder="Company"
+          class="w-full p-4 rounded-xl border"
+        />
+
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Your Message"
+          class="w-full p-4 rounded-xl border"
+          required
+        ></textarea>
+
+        <button
+          type="submit"
+          class="w-full bg-green-900 text-white py-4 rounded-xl font-semibold hover:bg-green-800 transition"
+        >
+          Send Message
+        </button>
+      </form>
+
+    </div>
+  </section>
+<script src="script.js"></script>
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-6">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+      © 2026 Green Jay Oil & Gas. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

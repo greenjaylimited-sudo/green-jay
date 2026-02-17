@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Jay Oil & Gas</title>
+  <meta name="description" content="Green Jay Oil & Gas — Reliable energy solutions with a commitment to safety, efficiency, and environmental responsibility." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+
+  <!-- Animations -->
+  <style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fadeUp { animation: fadeUp 1s ease forwards; }
+    .delay-1 { animation-delay: 0.2s; }
+    .delay-2 { animation-delay: 0.4s; }
+    .delay-3 { animation-delay: 0.6s; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+ <header class="bg-green-900 text-white">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+    <h1 class="text-2xl font-bold tracking-wide">Green Jay Oil & Gas</h1>
+
+    <!-- Desktop Nav -->
+    <nav class="space-x-6 hidden md:flex">
+      <a href="index.html" class="hover:text-green-300">Home</a>
+      <a href="about.html" class="hover:text-green-300">About</a>
+      <a href="services.html" class="hover:text-green-300">Services</a>
+      <a href="sustainability.html" class="hover:text-green-300">Sustainability</a>
+      <a href="contact.html" class="hover:text-green-300">Contact</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button id="menuBtn" class="md:hidden focus:outline-none">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2"
+           viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="hidden bg-green-900 md:hidden px-6 pb-6 space-y-4 animate-scaleIn">
+    <a href="index.html" class="block">Home</a>
+    <a href="about.html" class="block">About</a>
+    <a href="services.html" class="block">Services</a>
+    <a href="sustainability.html" class="block">Sustainability</a>
+    <a href="contact.html" class="block">Contact</a>
+  </div>
+</header>
+
+
+  <!-- Hero -->
+  <section class="relative text-white">
+    <div class="absolute inset-0">
+      <img src="hero.jpg" alt="Green Jay Oil & Gas operations" class="w-full h-full object-cover" />
+      <div class="absolute inset-0 bg-green-900/70"></div>
+    </div>
+    <div class="relative">
+    <div class="max-w-7xl mx-auto px-6 py-28 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight animate-fadeUp">A Global Energy Partner<br/>Built on Trust.</h2>
+        <p class="mt-6 text-lg text-green-100 animate-fadeUp delay-1">Green Jay Oil & Gas is a modern energy company delivering dependable oil and gas solutions at scale. We combine operational excellence, rigorous compliance, and responsible practices to support industries worldwide.</p>
+        <div class="mt-8 flex gap-4">
+          <a href="#services" class="bg-white text-green-900 px-6 py-3 rounded-xl font-semibold shadow hover:bg-green-100">Our Services</a>
+          <a href="#contact" class="border border-white px-6 py-3 rounded-xl font-semibold hover:bg-white hover:text-green-900">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hidden md:block">
+        <div class="bg-white/10 rounded-3xl p-10 shadow-xl">
+          <p class="text-sm uppercase tracking-widest text-green-200">Trusted Energy Partner</p>
+          <p class="mt-4 text-2xl font-semibold">From exploration to distribution, we fuel industries and communities with integrity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h3 class="text-3xl font-bold">About Green Jay</h3>
+        <p class="mt-6 text-gray-600 leading-relaxed">Green Jay Oil & Gas is a forward‑thinking energy company dedicated to delivering efficient oil and gas solutions across upstream and downstream operations. Our team combines deep industry expertise with modern technology to ensure operational excellence.</p>
+        <p class="mt-4 text-gray-600">We believe that long‑term success in energy depends on responsibility, transparency, and innovation.</p>
+      </div>
+      <div class="bg-gray-100 rounded-3xl p-10">
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3"><span class="text-green-700 font-bold">✓</span> Industry‑leading safety standards</li>
+          <li class="flex items-start gap-3"><span class="text-green-700 font-bold">✓</span> Experienced technical professionals</li>
+          <li class="flex items-start gap-3"><span class="text-green-700 font-bold">✓</span> Reliable and efficient operations</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-gray-50 py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Our Services</h3>
+      <p class="mt-4 text-center text-gray-600 max-w-2xl mx-auto">Comprehensive, compliant energy solutions designed for efficiency, reliability, and scale.</p>
+
+      <div class="mt-16 grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold">Exploration & Production</h4>
+          <p class="mt-4 text-gray-600">End‑to‑end upstream support with a focus on operational efficiency, asset integrity, and risk management.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold">Midstream & Logistics</h4>
+          <p class="mt-4 text-gray-600">Transportation, storage, and handling solutions aligned with international safety and compliance standards.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold">Advisory & Optimization</h4>
+          <p class="mt-4 text-gray-600">Technical and commercial advisory services focused on performance improvement and regulatory alignment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Operations -->
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      <div>
+        <h3 class="text-3xl font-bold">Operations & Capabilities</h3>
+        <p class="mt-6 text-gray-600 leading-relaxed">Our operations are structured to meet the demands of complex energy projects. We apply disciplined processes, experienced personnel, and modern technology to deliver consistent results across the value chain.</p>
+      </div>
+      <div class="bg-gray-100 rounded-3xl p-10">
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3"><span class="text-green-700 font-bold">✓</span> Asset integrity & performance management</li>
+          <li class="flex items-start gap-3"><span class="text-green-700 font-bold">✓</span> Strong HSE and risk controls</li>
+          <li class="flex items-start gap-3"><span class="text-green-700 font-bold">✓</span> Experienced multidisciplinary teams</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HSE & ESG -->
+  <section class="bg-green-50 py-24">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h3 class="text-3xl font-bold text-green-900">Health, Safety & Sustainability</h3>
+        <p class="mt-6 text-green-900 leading-relaxed">Health, safety, and environmental responsibility are fundamental to how Green Jay Oil & Gas operates. We maintain strict standards to protect our people, partners, and the communities where we work.</p>
+      </div>
+      <div class="bg-white rounded-3xl p-10 shadow">
+        <ul class="space-y-3 text-gray-700">
+          <li>• Zero‑harm safety culture</li>
+          <li>• Environmental impact mitigation</li>
+          <li>• Regulatory and ethical compliance</li>
+          <li>• Continuous improvement and reporting</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sustainability -->
+  <section id="sustainability" class="py-24">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      <div>
+        <h3 class="text-3xl font-bold">Sustainability Commitment</h3>
+        <p class="mt-6 text-gray-600 leading-relaxed">At Green Jay Oil & Gas, sustainability is integrated into every decision we make. We continuously invest in cleaner technologies, emissions reduction, and responsible resource management.</p>
+      </div>
+      <div class="bg-green-50 rounded-3xl p-10">
+        <p class="text-lg font-semibold text-green-900">Our focus areas include:</p>
+        <ul class="mt-4 space-y-3 text-green-900">
+          <li>• Environmental protection</li>
+          <li>• Operational efficiency</li>
+          <li>• Community engagement</li>
+          <li>• Regulatory compliance</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Profile -->
+  <section class="py-24 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Company Profile</h3>
+      <div class="mt-16 grid md:grid-cols-3 gap-10">
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold">Our Mission</h4>
+          <p class="mt-4 text-gray-600">To deliver safe, reliable, and efficient energy solutions that support economic growth while upholding the highest standards of responsibility and integrity.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold">Our Vision</h4>
+          <p class="mt-4 text-gray-600">To be a trusted global energy partner recognized for operational excellence, innovation, and sustainable value creation.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow">
+          <h4 class="text-xl font-semibold">Our Values</h4>
+          <ul class="mt-4 space-y-2 text-gray-600">
+            <li>• Safety and responsibility</li>
+            <li>• Integrity and transparency</li>
+            <li>• Performance and accountability</li>
+            <li>• Long‑term partnership</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects & Markets -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Projects & Markets</h3>
+      <p class="mt-4 text-center text-gray-600 max-w-3xl mx-auto">Green Jay Oil & Gas supports a diverse portfolio of energy activities across multiple regions, delivering solutions tailored to local and international requirements.</p>
+      <div class="mt-16 grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-100 p-8 rounded-2xl">
+          <h4 class="text-lg font-semibold">Upstream Assets</h4>
+          <p class="mt-3 text-gray-600">Participation in onshore and offshore exploration and production projects through strategic partnerships.</p>
+        </div>
+        <div class="bg-gray-100 p-8 rounded-2xl">
+          <h4 class="text-lg font-semibold">Midstream Operations</h4>
+          <p class="mt-3 text-gray-600">Logistics, storage, and transportation support for crude oil and refined products.</p>
+        </div>
+        <div class="bg-gray-100 p-8 rounded-2xl">
+          <h4 class="text-lg font-semibold">Regional Markets</h4>
+          <p class="mt-3 text-gray-600">Active engagement across emerging and established energy markets through compliant operating models.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section class="py-24 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center">Leadership</h3>
+      <p class="mt-4 text-center text-gray-600 max-w-2xl mx-auto">Our leadership team brings together deep industry knowledge, operational experience, and a commitment to responsible growth.</p>
+      <div class="mt-16 grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-8 rounded-2xl shadow text-center">
+          <h4 class="font-semibold text-lg">Chief Executive Officer</h4>
+          <p class="mt-2 text-gray-600">Strategic leadership and corporate governance</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow text-center">
+          <h4 class="font-semibold text-lg">Chief Operations Officer</h4>
+          <p class="mt-2 text-gray-600">Operational performance and project delivery</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow text-center">
+          <h4 class="font-semibold text-lg">Head of HSE & Compliance</h4>
+          <p class="mt-2 text-gray-600">Safety, sustainability, and regulatory alignment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-green-900 text-white py-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center animate-fadeUp">Contact Us</h3>
+      <p class="mt-4 text-green-200 text-center animate-fadeUp delay-1">Reach out to discuss partnerships, projects, or general inquiries.</p>
+      <form class="mt-12 grid md:grid-cols-2 gap-6 animate-fadeUp delay-2">
+        <input type="text" placeholder="Full Name" class="p-4 rounded-xl text-gray-800" />
+        <input type="email" placeholder="Email Address" class="p-4 rounded-xl text-gray-800" />
+        <input type="text" placeholder="Company" class="p-4 rounded-xl text-gray-800 md:col-span-2" />
+        <textarea placeholder="Your Message" rows="5" class="p-4 rounded-xl text-gray-800 md:col-span-2"></textarea>
+        <button type="submit" class="bg-white text-green-900 px-6 py-3 rounded-xl font-semibold md:col-span-2 hover:bg-green-100">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-400 py-6">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+      © 2026 Green Jay Oil & Gas. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

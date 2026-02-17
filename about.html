@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Green Jay Oil & Gas</title>
+  <meta name="description" content="Learn about Green Jay Oil & Gas, our mission, values, and commitment to responsible energy development." />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon.png">
+<link rel="manifest" href="site.webmanifest">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .animate-fadeUp {
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .animate-fadeIn {
+      opacity: 0;
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    .delay-1 { animation-delay: 0.2s; }
+    .delay-2 { animation-delay: 0.4s; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+<header class="bg-green-900 text-white sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+ <a href="index.html" class="flex items-center gap-3">
+  <img src="logo.png"
+       alt="Green Jay Oil & Gas Logo"
+       class="h-20 w-auto" />
+  <span class="sr-only">Green Jay Oil & Gas</span>
+</a>
+
+
+    <!-- Desktop Nav -->
+    <nav class="space-x-6 hidden md:flex">
+      <a href="index.html" class="hover:text-green-300">Home</a>
+      <a href="about.html" class="hover:text-green-300">About</a>
+      <a href="services.html" class="hover:text-green-300">Services</a>
+      <a href="sustainability.html" class="hover:text-green-300">Sustainability</a>
+      <a href="contact.html" class="hover:text-green-300">Contact</a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button id="menuBtn" class="md:hidden focus:outline-none">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2"
+           viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="hidden bg-green-900 md:hidden px-6 pb-6 space-y-4 animate-scaleIn">
+    <a href="index.html" class="block">Home</a>
+    <a href="about.html" class="block">About</a>
+    <a href="services.html" class="block">Services</a>
+    <a href="sustainability.html" class="block">Sustainability</a>
+    <a href="contact.html" class="block">Contact</a>
+  </div>
+</header>
+
+
+  <!-- Hero -->
+  <section class="relative text-white">
+    <div class="absolute inset-0">
+      <img src="about.jpg" alt="Green Jay Oil & Gas operations" class="w-full h-full object-cover" />
+    </div>
+    <div class="relative max-w-7xl mx-auto px-6 py-32 text-center">
+      <h2 class="text-4xl md:text-5xl font-extrabold animate-fadeUp">About Green Jay Oil & Gas</h2>
+      <p class="mt-6 text-lg text-green-100 animate-fadeUp delay-1">
+        Building energy solutions rooted in integrity, safety, and long-term value.
+      </p>
+    </div>
+  </section>
+
+  <!-- Company Overview -->
+  <section class="py-24 animate-fadeIn">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold">Who We Are</h3>
+      <p class="mt-6 text-gray-600 text-lg">
+        Green Jay Oil & Gas is an integrated energy company delivering responsible oil and gas solutions across exploration, production, logistics, and advisory services. We operate with a strong focus on safety, environmental stewardship, and operational excellence.
+      </p>
+    </div>
+  </section>
+
+  <!-- Mission & Values -->
+  <section class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-8 rounded-2xl shadow animate-fadeUp">
+        <h4 class="text-xl font-semibold">Our Mission</h4>
+        <p class="mt-4 text-gray-600">
+          To deliver reliable energy solutions while creating sustainable value for partners, communities, and stakeholders.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow animate-fadeUp delay-1">
+        <h4 class="text-xl font-semibold">Our Vision</h4>
+        <p class="mt-4 text-gray-600">
+          To be a trusted energy partner recognized for excellence, responsibility, and innovation in the global energy sector.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow animate-fadeUp delay-2">
+        <h4 class="text-xl font-semibold">Our Values</h4>
+        <p class="mt-4 text-gray-600">
+          Safety, integrity, accountability, and respect guide every decision we make and every project we deliver.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Leadership -->
+  <section class="py-24">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold">Leadership & Governance</h3>
+      <p class="mt-6 text-gray-600 text-lg">
+        Our leadership team brings deep industry experience, strong governance practices, and a commitment to ethical operations across all markets.
+      </p>
+    </div>
+  </section>
+<script src="script.js"></script>
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-6">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm">
+      © 2026 Green Jay Oil & Gas. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
